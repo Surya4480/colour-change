@@ -1,0 +1,33 @@
+
+.game{
+    
+    display: flex;
+    gap: 1.5vmin;
+    align-items: center;
+    justify-content: center;
+}
+.button{
+    height: 10vmin;
+    width: 10vmin;
+    border-radius: 1rem;
+    border: 4px solid black;
+    box-shadow: 0 0 1rem rgba(0, 0, 0, 0.3);
+    
+}
+
+
+#red{
+background-color: red;
+}
+
+#grey{
+    background-color:grey;
+    }
+    
+ #blue{     background-color: blue;   
+  }
+
+
+ #yellow{
+      background-color: yellow;
+  }
